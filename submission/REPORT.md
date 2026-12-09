@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Giữ ngưỡng chuẩn từ mẫu PREREG trước khi chạy val: tăng ròng `min_net_gain >= 4` (+10 pp trên 40 bài) để cải thiện có ý nghĩa thực chất, giới hạn `max_broken <= 2` và `max_protected_broken = 0` để không phá bài quan trọng, `max_token_increase_pct <= 20%` tránh nhồi context, `max_critical = 0`, `smoke_required = 3`, `require_significance = false` (vẫn báo p-value McNemar và bootstrap CI 90% với alpha 0.10). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
