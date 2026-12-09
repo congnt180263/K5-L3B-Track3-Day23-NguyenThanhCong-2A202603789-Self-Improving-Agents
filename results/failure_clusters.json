@@ -75,6 +75,7 @@
       }
     ],
     "hypothesis": "Agent qua test công khai nhưng bỏ sót hợp đồng biên của nhóm chunk: phải giữ lại batch cuối chưa đủ kích thước và từ chối (raise ValueError) khi đầu vào rỗng hoặc size không dương (<= 0).",
+    "key": "chunk:edge_empty",
     "split": "dev",
     "task_ids": [
       "dev-chunk-50ce085b3a",
@@ -158,6 +159,7 @@
       }
     ],
     "hypothesis": "Agent qua test công khai nhưng không giữ đúng thứ tự gặp đầu tiên (encounter order), hỗ trợ reverse/phần tử dạng list không hash được hoặc loại sentinel ignored đúng yêu cầu nhóm dedupe.",
+    "key": "dedupe:edge_order",
     "split": "dev",
     "task_ids": [
       "dev-dedupe-0ca8583033",
@@ -241,6 +243,7 @@
       }
     ],
     "hypothesis": "Agent qua test công khai nhưng bỏ sót phần tử cửa sổ cuối (range bị thiếu +1) hoặc không từ chối window <= 0, input rỗng và window lớn hơn độ dài chuỗi.",
+    "key": "moving_average:edge_window",
     "split": "dev",
     "task_ids": [
       "dev-moving-average-67f4d2b7bd",

@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Trong nhóm chunk của tập dev (dev-chunk-50ce085b3a, dev-chunk-5a0b7d48d0, dev-chunk-f227677edf), hàm vượt qua test công khai nhưng bỏ sót hợp đồng biên: phải giữ batch cuối chưa đủ kích thước và từ chối (raise ValueError) khi đầu vào rỗng hoặc size không dương.",
+  "lesson": "For chunk, keep the final partial batch and reject empty input or nonpositive size.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 12.5,
+  "predicted_token_change_pct": 6.0
 }
